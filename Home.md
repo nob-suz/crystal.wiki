@@ -1,6 +1,6 @@
 Welcome to the crystal wiki!
 
-日本語での説明は、１．最初に　　をご覧ください
+#日本語での説明は、１．最初に　　をご覧ください
 
 # Website
 
@@ -22,4 +22,7 @@ Welcome to the crystal wiki!
 
 # Official Documentation
 
-* [http://crystal-lang.org/docs/](http://crystal-lang.org/docs/) (in progress)
+Both in progress:
+
+* [Official docs](http://crystal-lang.org/docs)
+* [Standard library API](http://crystal-lang.org/api)
