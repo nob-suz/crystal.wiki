@@ -1,5 +1,7 @@
 Welcome to the crystal wiki!
 
+日本語での説明は、１．最初に　　をご覧ください
+
 # Website
 
 * [http://crystal-lang.org](http://crystal-lang.org)
