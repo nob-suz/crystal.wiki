@@ -6,6 +6,8 @@ Welcome to the crystal wiki!
 
 * [http://crystal-lang.org](http://crystal-lang.org)
 
+　（参考に[Google翻訳されたManastech/Crystal Gitページ](https://translate.googleusercontent.com/translate_c?depth=1&hl=ja&ie=UTF8&prev=_t&rurl=translate.google.co.jp&sl=en&tl=ja&u=https://github.com/manastech/crystal&usg=ALkJrhjFellRbj6RWGOjx_zrOgndVD54Ug)　）
+
 # Google Group
 
 * [Google Group](https://groups.google.com/forum/?fromgroups#!forum/crystal-lang)
@@ -25,4 +27,7 @@ Welcome to the crystal wiki!
 Both in progress:
 
 * [Official docs](http://crystal-lang.org/docs)
+
+　（参考に[Google翻訳された公式ドキュメント](https://translate.google.co.jp/translate?sl=en&tl=ja&js=y&prev=_t&hl=ja&ie=UTF-8&u=http%3A%2F%2Fcrystal-lang.org%2Fdocs%2F&edit-text=)　）
+
 * [Standard library API](http://crystal-lang.org/api)
