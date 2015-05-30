@@ -31,3 +31,11 @@ Both in progress:
 　（参考に[Google翻訳された公式ドキュメント](https://translate.google.co.jp/translate?sl=en&tl=ja&js=y&prev=_t&hl=ja&ie=UTF-8&u=http%3A%2F%2Fcrystal-lang.org%2Fdocs%2F&edit-text=)　）
 
 * [Standard library API](http://crystal-lang.org/api)
+
+# Try it online
+
+[play.crystal-lang.org]
+(http://play.crystal-lang.org/#/cr)
+
+
+
